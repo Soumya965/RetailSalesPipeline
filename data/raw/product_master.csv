@@ -1,0 +1,101 @@
+product_name,category,brand,unit,price
+Amul Milk,Dairy,Amul,1L,68.0
+Mother Dairy Milk,Dairy,Mother Dairy,1L,66.0
+Amul Curd,Dairy,Amul,500g,45.0
+Amul Butter,Dairy,Amul,500g,275.0
+Amul Cheese,Dairy,Amul,200g,145.0
+Amul Paneer,Dairy,Amul,200g,110.0
+Amul Ghee,Dairy,Amul,1L,650.0
+Nestle Yogurt,Dairy,Nestle,400g,80.0
+Britannia Cheese,Dairy,Britannia,200g,155.0
+Heritage Milk,Dairy,Heritage,1L,67.0
+Aashirvaad Atta,Grocery,Aashirvaad,5kg,320.0
+India Gate Basmati Rice,Grocery,India Gate,5kg,520.0
+Tata Salt,Grocery,Tata,1kg,30.0
+Tata Sampann Toor Dal,Grocery,Tata Sampann,1kg,185.0
+Fortune Sugar,Grocery,Fortune,1kg,52.0
+Rajma,Grocery,Organic India,1kg,160.0
+Chana Dal,Grocery,24 Mantra,1kg,110.0
+Moong Dal,Grocery,Tata Sampann,1kg,145.0
+Poha,Grocery,Natureland,1kg,95.0
+Suji,Grocery,Pillsbury,1kg,55.0
+Coca-Cola,Beverages,Coca-Cola,500ml,40.0
+Pepsi,Beverages,Pepsi,500ml,40.0
+Sprite,Beverages,Coca-Cola,750ml,50.0
+Fanta,Beverages,Coca-Cola,750ml,50.0
+Thums Up,Beverages,Coca-Cola,750ml,50.0
+Maaza,Beverages,Coca-Cola,600ml,45.0
+Frooti,Beverages,Parle,1L,70.0
+Real Orange Juice,Beverages,Dabur,1L,125.0
+Tropicana Mixed Fruit,Beverages,Tropicana,1L,130.0
+Red Bull,Beverages,Red Bull,250ml,125.0
+Lay's Classic,Snacks,Lay's,52g,20.0
+Lay's Magic Masala,Snacks,Lay's,52g,20.0
+Kurkure Masala Munch,Snacks,Kurkure,90g,30.0
+Bingo Mad Angles,Snacks,Bingo,70g,25.0
+Haldiram Bhujia,Snacks,Haldiram,200g,70.0
+Balaji Wafers,Snacks,Balaji,90g,30.0
+Too Yumm Chips,Snacks,Too Yumm,75g,30.0
+Uncle Chips,Snacks,Uncle Chips,50g,20.0
+Pringles Original,Snacks,Pringles,107g,120.0
+Doritos Nacho Cheese,Snacks,Doritos,82g,50.0
+Colgate Toothpaste,Personal Care,Colgate,200g,120.0
+Dove Shampoo,Personal Care,Dove,340ml,250.0
+Head and Shoulders Shampoo,Personal Care,Head and Shoulders,340ml,280.0
+Lux Soap,Personal Care,Lux,100g,40.0
+Dettol Handwash,Personal Care,Dettol,250ml,110.0
+Nivea Cream,Personal Care,Nivea,100ml,150.0
+Himalaya Face Wash,Personal Care,Himalaya,100ml,140.0
+Pears Soap,Personal Care,Pears,125g,55.0
+Clinic Plus Shampoo,Personal Care,Clinic Plus,175ml,120.0
+Lifebuoy Soap,Personal Care,Lifebuoy,100g,35.0
+Surf Excel Detergent,Household,Surf Excel,1kg,220.0
+Ariel Detergent,Household,Ariel,1kg,230.0
+Vim Dishwash,Household,Vim,500ml,110.0
+Harpic Toilet Cleaner,Household,Harpic,500ml,95.0
+Lizol Floor Cleaner,Household,Lizol,500ml,120.0
+Scotch Brite Scrub,Household,Scotch Brite,Pack of 3,90.0
+Colin Glass Cleaner,Household,Colin,500ml,110.0
+Tide Detergent,Household,Tide,1kg,180.0
+Good Knight Repellent,Household,Good Knight,45 nights,95.0
+Hit Mosquito Spray,Household,Hit,400ml,220.0
+Fortune Sunflower Oil,Cooking Oil,Fortune,1L,160.0
+Saffola Gold Oil,Cooking Oil,Saffola,1L,190.0
+Tata Palmolein Oil,Cooking Oil,Tata,1L,150.0
+Freedom Sunflower Oil,Cooking Oil,Freedom,1L,155.0
+Gemini Oil,Cooking Oil,Gemini,1L,170.0
+Dhara Mustard Oil,Cooking Oil,Dhara,1L,175.0
+Patanjali Mustard Oil,Cooking Oil,Patanjali,1L,165.0
+Groundnut Oil,Cooking Oil,Healthy Choice,1L,180.0
+Rice Bran Oil,Cooking Oil,Fortune,1L,175.0
+Coconut Oil,Cooking Oil,Parachute,1L,210.0
+Britannia Bread,Bakery,Britannia,400g,45.0
+Modern Bread,Bakery,Modern,400g,40.0
+Brown Bread,Bakery,Harvest Gold,400g,55.0
+Milk Bread,Bakery,Britannia,400g,50.0
+Rusk,Bakery,Britannia,300g,70.0
+Pav Bread,Bakery,Modern,200g,35.0
+Chocolate Cup Cake,Bakery,Monginis,Pack of 2,80.0
+Blueberry Muffin,Bakery,Monginis,Pack of 2,100.0
+Butter Cookies,Bakery,Sunfeast,200g,90.0
+Croissant,Bakery,Monginis,100g,60.0
+McCain French Fries,Frozen Foods,McCain,750g,180.0
+McCain Nuggets,Frozen Foods,McCain,400g,160.0
+Frozen Green Peas,Frozen Foods,Safal,500g,90.0
+Frozen Sweet Corn,Frozen Foods,Safal,500g,100.0
+Frozen Paratha,Frozen Foods,ITC,400g,120.0
+Frozen Samosa,Frozen Foods,McCain,400g,130.0
+Frozen Pizza,Frozen Foods,ITC,300g,200.0
+Frozen Momos,Frozen Foods,Prasuma,400g,180.0
+Frozen Paneer,Frozen Foods,Amul,200g,110.0
+Frozen Snacks,Frozen Foods,McCain,500g,150.0
+Classmate Notebook,Stationery,Classmate,200 pages,80.0
+Apsara Pencil,Stationery,Apsara,Pack of 10,50.0
+Nataraj Pencil,Stationery,Nataraj,Pack of 10,40.0
+Reynolds Pen,Stationery,Reynolds,Pack of 5,60.0
+Cello Pen,Stationery,Cello,Pack of 5,70.0
+Fevicol Adhesive,Stationery,Fevicol,100g,50.0
+Camlin Colour Set,Stationery,Camlin,12 colors,120.0
+Eraser,Stationery,Nataraj,Pack of 5,25.0
+Sharpener,Stationery,Apsara,Pack of 5,30.0
+Geometry Box,Stationery,Camlin,1 box,150.0
